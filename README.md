@@ -1,6 +1,5 @@
 # ESE5023_Assignments_12632719
 ## push homework here
-## Assignment1 has pushed
 
 Comments on HW2 from Yali （99/100）
 
